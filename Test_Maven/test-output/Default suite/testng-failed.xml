@@ -5,6 +5,7 @@
     <classes>
       <class name="Simpior.Test_Maven.Test_Login">
         <methods>
+          <include name="afterTest"/>
           <include name="test1"/>
           <include name="beforeTest"/>
         </methods>
