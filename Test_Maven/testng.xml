@@ -1,9 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
-<suite name="Suite">
-  <test thread-count="5" name="TestNg_1">
-    <classes>
-      <class name="Simpior.Test_Maven.Test_Login"/>
-    </classes>
-  </test> <!-- TestNg_1 -->
-</suite> <!-- Suite -->
+<suite thread-count="3" name="Suite" parallel="classes">
+	<test name="TestNg_1">
+		<classes>
+			<class name="Simpior.Test_Maven.Test_Login" />
+			<class name="Simpior.Test_Maven.AddBackPack_Test" />
+			<class name="Simpior.Test_Maven.AddBilkeLight_Test" />
+		</classes>
+	</test> <!--
+	TestNg_1 -->
+</suite> <!--
+Suite -->
