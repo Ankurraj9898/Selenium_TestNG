@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Suite]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" name="Cross Browser Test(failed)">
+    <parameter name="BrowserName" value="Firefox"/>
+    <classes>
+      <class name="Simpior.Test_Maven.AddBackPack_Test">
+        <methods>
+          <include name="afterTest"/>
+          <include name="Test2"/>
+          <include name="beforeTest"/>
+          <include name="Test1"/>
+        </methods>
+      </class> <!-- Simpior.Test_Maven.AddBackPack_Test -->
+    </classes>
+  </test> <!-- Cross Browser Test(failed) -->
+</suite> <!-- Failed suite [Suite] -->

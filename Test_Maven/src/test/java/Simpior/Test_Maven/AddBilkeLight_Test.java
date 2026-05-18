@@ -8,6 +8,7 @@ import Base_Class.MasterClass;
 import org.openqa.selenium.WebDriver;
 import org.testng.annotations.AfterTest;
 import org.testng.annotations.BeforeTest;
+import org.testng.annotations.Parameters;
 
 public class AddBilkeLight_Test extends MasterClass {
 
@@ -15,8 +16,9 @@ public class AddBilkeLight_Test extends MasterClass {
 	AddBikeLight obj2;
 
 	@BeforeTest
-	public void beforeTest() {
-		driver = this.openBrowser();
+	@Parameters({"BrowserName"})
+	public void beforeTest(String str) {
+		driver = this.openBrowser(str);
 		driver = this.launchApp();
 		obj2 = new AddBikeLight(driver);
 	}

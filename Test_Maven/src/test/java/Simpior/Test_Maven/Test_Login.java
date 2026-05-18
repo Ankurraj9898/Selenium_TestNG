@@ -19,7 +19,7 @@ public class Test_Login extends MasterClass {
  
   @BeforeTest
   public void beforeTest() {
-	 driver= this.openBrowser();
+	 driver= this.openBrowser("Chrome");
 	 driver=this.launchApp();
   }
 
